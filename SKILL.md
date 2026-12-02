@@ -43,11 +43,11 @@ Why: each manual step re-sends the page or a screenshot through the model. A scr
 - Put many frames or thumbnails into one contact sheet image instead of reading each one (ffmpeg `tile` or ImageMagick `montage`).
 - Print numbers, not page dumps. A script that prints "41 of 41 prices match" beats reading 41 pages.
 
-This does not replace checking with your own eyes. The `verify-before-claim` skill still applies: a cropped image you looked at is a check; a script that saved 70 screenshots nobody opened is not.
+This does not replace checking with your own eyes. The [`verify-before-claim`](https://github.com/vishant-art/verify-before-claim) skill still applies: a cropped image you looked at is a check; a script that saved 70 screenshots nobody opened is not.
 
 ### 3. Bulk API calls
 
-- Use async report jobs for large pulls (for example Meta's `/insights` with a report run id) instead of hundreds of small calls. See the `meta-api-safe-ops` skill.
+- Use async report jobs for large pulls (for example Meta's `/insights` with a report run id) instead of hundreds of small calls. See the [`meta-api-safe-ops`](https://github.com/vishant-art/meta-api-safe-ops) skill.
 - Ask for only the fields you need.
 - Save raw pulls to a file and read summaries from it.
 

@@ -12,6 +12,16 @@ git clone https://github.com/vishant-art/token-efficient-agent-work ~/.claude/sk
 
 Start a new Claude Code session and the skill loads. To use it in one project only, clone it into that project's `.claude/skills/` folder.
 
+## Needs
+
+Nothing to install. The browser examples assume Playwright or Puppeteer; the contact sheet examples assume `ffmpeg` or ImageMagick, if you use them.
+
+## First run
+
+Say to Claude: "We are using too many tokens. Apply token-efficient-agent-work to this project."
+
+You should see a short list of where the tokens go in this setup (always-loaded files, MCP servers, hooks, long chats, agents), an estimate in tokens (characters divided by 4), and specific cuts that keep every quality check.
+
 ## Inside
 
 - `SKILL.md`: the method and the rules, with the reason for each.
